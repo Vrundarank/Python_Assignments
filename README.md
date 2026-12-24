@@ -1,2 +1,2 @@
 # Python_Assignments
-Every Pyhton Assignment 
+Every Python Assignment 
