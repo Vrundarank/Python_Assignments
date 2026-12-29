@@ -1,0 +1,23 @@
+#///////////////////////////////////////////////////////////////////////////////////////////////////////
+#
+#    Method Name:          Display()
+#    Description:          Accepts two numbers and returns maximum number using lambda function.
+#    Input:                Two numbers
+#    Output:               Maximum number
+#    Author:               Vrundarank Shivaji Parite
+#    Date:                 29/12/2026
+#
+#///////////////////////////////////////////////////////////////////////////////////////////////////////
+
+
+def Display():
+    Max = lambda No1, No2: No1 if No1 > No2 else No2
+
+    A = int(input("Enter first number: "))
+    B = int(input("Enter second number: "))
+
+    print(Max(A, B))
+
+
+if __name__ == "__main__":
+    Display()
